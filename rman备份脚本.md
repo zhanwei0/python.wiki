@@ -1,4 +1,6 @@
 ****### full_backup
+***
+
 source /home/oracle/.bash_profile  
 rman target / log=/home/oracle/backup/backupall_rman.log<<EOF  
 run  
